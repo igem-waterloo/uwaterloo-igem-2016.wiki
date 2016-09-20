@@ -1,3 +1,5 @@
+# Codeboook
+
 ## Introduction:
 
 iGEM (International Genetically Engineered Machine) is an annual academic team competition that hosts their final ‘Jamboree’ in Boston, Massachusetts. 2015 was the thirteenth year of competition drawing over 2700 participants on 259 teams from 40 countries. Out of these 259 teams, 227 of them earned competition medals: 55 bronze, 57 silver, and 115 gold. On top of this, competition judges 216 special awards and award nominations, honouring both exemplary projects in the 15 project tracks and particularly excellent presentation components including best poster, best software, and best integrated human practices.
@@ -8,13 +10,13 @@ The University of Waterloo iGEM policy and practices team is researching network
 
 Furthermore, the team will explain the methodology on how the data was compiled onto the 
 
-*Significant*: In iGEM, where ideas are constantly being fostered, data is constantly being obtained and collaboration networks are constantly being built, the idea of significance plays a vital role in determining the validity of contributions and how medal criteria is met.  In the Registry of Standard Biological Parts, a contribution is defined as “a significant improvement.”  In essence, this definition can be transferred to multiple scenarios within and between iGEM teams.  A contribution is significant if it betters a project or a team, ultimately contributing towards its advancement.  That being said, significance is also largely subjective because what one may see as beneficial, another may see as counterproductive and hindering progression.  Sometimes (although perhaps not seen in the moment), a setback can actually lead to an alternate route or finding that would otherwise have remained unexplored, thus having the potential to significantly improve the project.  It is for this reason that significance, especially in the context of contributions, is not easily definable.  However, what this ambiguity has presented is an opportunity to really push boundaries and challenge current mentalities held within the field of synthetic biology.  It encourages the sharing of ideas, the donation of aid - contributions of any sort for that matter, because regardless of its form, each contribution has the potential to be significant in its own way.
+**Significant**: In iGEM, where ideas are constantly being fostered, data is constantly being obtained and collaboration networks are constantly being built, the idea of significance plays a vital role in determining the validity of contributions and how medal criteria is met.  In the Registry of Standard Biological Parts, a contribution is defined as “a significant improvement.”  In essence, this definition can be transferred to multiple scenarios within and between iGEM teams.  A contribution is significant if it betters a project or a team, ultimately contributing towards its advancement.  That being said, significance is also largely subjective because what one may see as beneficial, another may see as counterproductive and hindering progression.  Sometimes (although perhaps not seen in the moment), a setback can actually lead to an alternate route or finding that would otherwise have remained unexplored, thus having the potential to significantly improve the project.  It is for this reason that significance, especially in the context of contributions, is not easily definable.  However, what this ambiguity has presented is an opportunity to really push boundaries and challenge current mentalities held within the field of synthetic biology.  It encourages the sharing of ideas, the donation of aid - contributions of any sort for that matter, because regardless of its form, each contribution has the potential to be significant in its own way.
 
-*Medal Criteria*: The 2016 iGEM judging handbook explains the reasoning behind medal criteria and the variations of criteria depending on factors such as age and track.  It states that there are different medal requirements for Standard Tracks (High School teams included) and Special Tracks.  Rather than standard motivations of competition where teams are competing against each other, iGEM teams are ultimately competing against themselves as they strive to meet criteria, with different criteria translating to the attainment of different medals.  While many medal criteria can be assessed by following static wiki page links found in the judging forms, it is also the team’s responsibility to convince judges that they have met criteria.
+**Medal Criteria**: The 2016 iGEM judging handbook explains the reasoning behind medal criteria and the variations of criteria depending on factors such as age and track.  It states that there are different medal requirements for Standard Tracks (High School teams included) and Special Tracks.  Rather than standard motivations of competition where teams are competing against each other, iGEM teams are ultimately competing against themselves as they strive to meet criteria, with different criteria translating to the attainment of different medals.  While many medal criteria can be assessed by following static wiki page links found in the judging forms, it is also the team’s responsibility to convince judges that they have met criteria.
 
-*Registered Team*: iGEM teams range greatly in age, size, and origin.  They tend to consist primarily of undergraduate students from accredited postsecondary institutions, but teams can also be composed of high school students or lab members of the greater community.  iGEM HQ recommends teams to be gender-balanced and have between 8 and 15 members.  It also compares iGEM teams to sports teams in that all members have different roles and responsibilities.  Roles include General Team Players (Students), General Managers (Primary and Secondary PIs), Team Captains (Student Team Leaders), Head Coaches (Instructors), and Assistant Coaches (Advisors).  The 3 team sections are Undergraduate, Overgraduate, and High School.  
+**Registered Team**: iGEM teams range greatly in age, size, and origin.  They tend to consist primarily of undergraduate students from accredited postsecondary institutions, but teams can also be composed of high school students or lab members of the greater community.  iGEM HQ recommends teams to be gender-balanced and have between 8 and 15 members.  It also compares iGEM teams to sports teams in that all members have different roles and responsibilities.  Roles include General Team Players (Students), General Managers (Primary and Secondary PIs), Team Captains (Student Team Leaders), Head Coaches (Instructors), and Assistant Coaches (Advisors).  The 3 team sections are Undergraduate, Overgraduate, and High School.  
 
-*Team Wiki*: Wiki pages provide teams with a space to communicate their project to others and make a case for how they have met criteria.  The general requirements of a wiki are project overview, project design, project results, and medal criteria checklist.  All iGEM teams are given a namespace on the iGEM wiki with their team name, and teams are allowed to create and edit pages solely within their respective team namespace.   iGEM HQ refers to wikis as the “public-facing representation” of a team’s project, stating that wikis should be understandable by  non-scientists as well as by judges who are not familiar with projects prior to the judging phase.  All iGEM teams are required to deliver a team wiki, poster, presentation, project attribution, registry part pages, sample submissions, safety forms, and a judging form.  Additionally, teams must follow all Laboratory Safety Rules, adhere to the Responsible Conduct Committee’s Conduct Policy, be intellectually honest, and treat everyone with respect throughout the duration of the competition, as well as contribute positively to society.
+**Team Wiki**: Wiki pages provide teams with a space to communicate their project to others and make a case for how they have met criteria.  The general requirements of a wiki are project overview, project design, project results, and medal criteria checklist.  All iGEM teams are given a namespace on the iGEM wiki with their team name, and teams are allowed to create and edit pages solely within their respective team namespace.   iGEM HQ refers to wikis as the “public-facing representation” of a team’s project, stating that wikis should be understandable by  non-scientists as well as by judges who are not familiar with projects prior to the judging phase.  All iGEM teams are required to deliver a team wiki, poster, presentation, project attribution, registry part pages, sample submissions, safety forms, and a judging form.  Additionally, teams must follow all Laboratory Safety Rules, adhere to the Responsible Conduct Committee’s Conduct Policy, be intellectually honest, and treat everyone with respect throughout the duration of the competition, as well as contribute positively to society.
 
 ## Methods:
 
@@ -27,17 +29,17 @@ Two links were then derived from the initial iGEM results website. These were th
 The next link that was followed was finally the team’s Wiki page. This would then give us the most important information for this network analysis: the team’s collaboration and who the recipient teams were. All team’s Wiki’s were formatted differently, but most followed a familiar format. On the top headings of the home page, a Collaboration heading could be found on its own, or also under the Human Practices heading. Once arriving at this page, it would then be up to us to make a judgement call on whether a collaboration was valid enough to record on our networking spreadsheet or not. Below will be our method on how we determined if a collaboration was valid or not, with example edge cases to help explain further. 
 
 ### Fields
-Donor
-Country
-Continent
-Medal Colour
-Team Size
-Auxiliary Team Members
-Recipient Team
-Special Awards (Yes or no?)
-Special Awards Awarded
+* Donor
+* Country
+* Continent
+* Medal Colour
+* Team Size
+* Auxiliary Team Members
+* Recipient Team
+* Special Awards (Yes or no?)
+* Special Awards Awarded
 
-### WHAT COUNTS AS COLLABORATION (loose definition for the purpose of edge cases): 
+## WHAT COUNTS AS COLLABORATION: 
 > Convince the judges you have helped any registered iGEM team from high school, a different track, another university, or another institution in a significant way by, for example, mentoring a new team, characterizing a part, debugging a construct, modeling/simulating their system or helping validate a software/hardware solution to a synbio problem.
 -[iGEM HQ](http://2016.igem.org/Judging/Medals)
 
@@ -64,3 +66,6 @@ The iGEM teams representing University of Sydney, Linköping University, Birbeck
 5. Korea_U_Seoul
 
 The University of Korea created a large survey that many teams or the general public eventually filled out to gather data with. The questions ranged from asking if others were aware about the concept of synthetic biology, to other questions based on open science. Although other teams did reciprocate these surveys that gave information to help the University of Korea with further research, there was no exchange of ideas in lab work, mathematical modelling or policy and practice work that helped both teams grow and learn.
+
+# Collaboration Network Analysis
+# Recommended Interventions
