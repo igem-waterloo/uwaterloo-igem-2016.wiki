@@ -7,7 +7,7 @@ Welcome to the uwaterloo-igem-2016 wiki!
 ## Policy and Practices documentation
 * [Open Science](https://github.com/igem-waterloo/uwaterloo-igem-2016/wiki/Open-Science)
 * [Networks](https://github.com/igem-waterloo/uwaterloo-igem-2016/wiki/Networks)
-* [Synenergene]
+* [Synenergene](https://github.com/igem-waterloo/uwaterloo-igem-2016/wiki/Synenergene)
 * [Public Service Announcement]
 * [Shad Valley]
 * [SYNBIO101]
