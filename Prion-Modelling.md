@@ -1,3 +1,5 @@
+This will likely end up being our "Model" page, which is another specific page requirement if we want to be considered for the "Best Model" special award.
+
 # Overview
 What this told us about the project, how this interfaced with lab
 
