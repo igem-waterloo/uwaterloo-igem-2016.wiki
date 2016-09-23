@@ -33,9 +33,10 @@ PHYRE was run to estimate the effects of adding the stop codon to the sequence w
 The secondary structure of the original CFP protein can be accessed [here](http://www.rcsb.org/pdb/explore/remediatedSequence.do?structureId=2WSO). 
 
 # References
-Beier, H. (2001). Misreading of termination codons in eukaryotes by natural nonsense suppressor tRNAs. Nucleic Acids Research, 29(23), 4767–4782.
-Demachy, I., Ridard, J., Laguitton-Pasquier, H., Durnerin, E., Vallverdu, G., Archirel, P., & Lévy, B. (2005). Cyan fluorescent protein: molecular dynamics, simulations, and electronic absorption spectrum. The Journal of Physical Chemistry. B, 109(50), 24121–24133.
-Jungreis, I., Lin, M. F., Spokony, R., Chan, C. S., Negre, N., Victorsen, A. Kellis, M. (2011). Evidence of abundant stop codon readthrough in Drosophila and other metazoa. Genome Research, 21(12), 2096–2113.
-Keeling, K. M. (2004). Leaky termination at premature stop codons antagonizes nonsense-mediated mRNA decay in S. cerevisiae. RNA , 10(4), 691–703.
-Namy, O., Olivier, N., Isabelle, H., & Jean-Pierre, R. (2001). Impact of the six nucleotides downstream of the stop codon on translation termination. EMBO Reports, 2(9), 787–793.
-Williams, I., Richardson, J., Starkey, A., & Stansfield, I. (2004). Genome-wide prediction of stop codon readthrough during translation in the yeast Saccharomyces cerevisiae. Nucleic Acids Research, 32(22), 6605–6616.
+* Beier, H. (2001). Misreading of termination codons in eukaryotes by natural nonsense suppressor tRNAs. Nucleic Acids Research, 29(23), 4767–4782.
+* Demachy, I., Ridard, J., Laguitton-Pasquier, H., Durnerin, E., Vallverdu, G., Archirel, P., & Lévy, B. (2005). Cyan fluorescent protein: molecular dynamics, simulations, and electronic absorption spectrum. The Journal of Physical Chemistry. B, 109(50), 24121–24133.
+* Jungreis, I., Lin, M. F., Spokony, R., Chan, C. S., Negre, N., Victorsen, A. Kellis, M. (2011). Evidence of abundant stop codon readthrough in Drosophila and other metazoa. Genome Research, 21(12), 2096–2113.
+* Keeling, K. M. (2004). Leaky termination at premature stop codons antagonizes nonsense-mediated mRNA decay in S. cerevisiae. RNA , 10(4), 691–703.
+* Namy, O., Olivier, N., Isabelle, H., & Jean-Pierre, R. (2001). Impact of the six nucleotides downstream of the stop codon on translation termination. EMBO Reports, 2(9), 787–793.
+* Williams, I., Richardson, J., Starkey, A., & Stansfield, I. (2004). Genome-wide prediction of stop codon readthrough during translation in the yeast Saccharomyces cerevisiae. Nucleic Acids Research, 32(22), 6605–6616.
+* https://www.dropbox.com/home/Waterloo%20iGEM%202016%20(1)/Math%20Modelling?preview=2016-07-09+References.docx
