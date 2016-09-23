@@ -15,3 +15,4 @@ Why we selected the equation we did, the conditions under which it will work, et
 # Assumptions
 
 # References
+https://www.dropbox.com/home/Waterloo%20iGEM%202016%20(1)/Math%20Modelling?preview=2016-07-09+References.docx
