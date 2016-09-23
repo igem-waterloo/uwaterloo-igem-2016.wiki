@@ -4,10 +4,11 @@ Welcome to the uwaterloo-igem-2016 wiki!
 
 ## Mathematical Modelling documentation
 * [Networks](https://github.com/igem-waterloo/uwaterloo-igem-2016/wiki/Networks-Math)
-* [Stop Codon]
-* [Gene Retention]
-* [Prion Aggregation]
-* [CRISPR-dCas9]
+* [Stop Codon](https://github.com/igem-waterloo/uwaterloo-igem-2016/wiki/Stop-Codon-Selection)
+* [Stop Codon Programme](https://github.com/igem-waterloo/uwaterloo-igem-2016/wiki/Software-Tool)
+* [Gene Retention](https://github.com/igem-waterloo/uwaterloo-igem-2016/wiki/Gene-Retention)
+* [Prion Aggregation](https://github.com/igem-waterloo/uwaterloo-igem-2016/wiki/Prion-Modelling)
+* [CRISPR-dCas9](https://github.com/igem-waterloo/uwaterloo-igem-2016/wiki/CRISPR-dCas9)
 
 ## Policy and Practices documentation
 * [Open Science](https://github.com/igem-waterloo/uwaterloo-igem-2016/wiki/Open-Science)
