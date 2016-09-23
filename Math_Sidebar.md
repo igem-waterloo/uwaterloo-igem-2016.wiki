@@ -4,6 +4,6 @@
 **L&D Collab**  
 [Stop Codon](https://github.com/igem-waterloo/uwaterloo-igem-2016/wiki/Stop-Codon-Selection)  
 [Stop Codon Programme](https://github.com/igem-waterloo/uwaterloo-igem-2016/wiki/Software-Tool)  
-[Gene Retention]  
+[Gene Retention](https://github.com/igem-waterloo/uwaterloo-igem-2016/wiki/Gene-Retention)  
 [CRISPR-dCas9]  
 [Prion Aggregation]  
