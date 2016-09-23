@@ -2,7 +2,7 @@
 **P&P Collab**  
 [Networks](https://github.com/igem-waterloo/uwaterloo-igem-2016/wiki/Networks-Math)  
 **L&D Collab**  
-[Stop Codon]  
+[Stop Codon](https://github.com/igem-waterloo/uwaterloo-igem-2016/wiki/Stop-Codon-Selection)  
 [Gene Retention]  
 [CRISPR-dCas9]  
 [Prion Aggregation]  
