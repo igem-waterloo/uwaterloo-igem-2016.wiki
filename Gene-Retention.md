@@ -1,6 +1,6 @@
 Example pages:
 Waterloo 2014 won best model: http://2014.igem.org/Team:Waterloo/Math_Book/CRISPRi   
-Zurich 2014 visualised their model _really_ well http://2014.igem.org/Team:ETH_Zurich/modeling/overview   
+Zurich 2014 visualised their model _really_ well - we could try visualising our work in a similar way? http://2014.igem.org/Team:ETH_Zurich/modeling/overview   
 We can talk about how we want to present our work next meeting
 
 # Overview
