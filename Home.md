@@ -1,5 +1,16 @@
 Welcome to the uwaterloo-igem-2016 wiki!
 
+## General Pages
+Landing Page graphic for trigger, signal, control - Ayan
+Project Description - Patrick 
+Design - Zoë
+Collaboration - Patricia
+Results - Alicia
+Safety Page- Ayan 
+Awards Page - Patrick 
+Team Page - Ayan
+Attributions - Ayan
+
 ## Lab and Design documentation
 
 ## Mathematical Modelling documentation
