@@ -67,5 +67,44 @@ The iGEM teams representing University of Sydney, Linköping University, Birbeck
 
 The University of Korea created a large survey that many teams or the general public eventually filled out to gather data with. The questions ranged from asking if others were aware about the concept of synthetic biology, to other questions based on open science. Although other teams did reciprocate these surveys that gave information to help the University of Korea with further research, there was no exchange of ideas in lab work, mathematical modelling or policy and practice work that helped both teams grow and learn.
 
+## Simple Statistics
+Total collaborations: **597**
+####  Collaboration Actors
+|  Role      | Number of unique teams |
+| ---------- |:----------------------:|
+|  Donor     | 208                    |
+|  Recipient | 231                    |
+
+#### Donor Team Size
+|  Type of Member  |    Mean   |
+| ---------------- | :-------: |
+|      Student     | 14        |
+|    Auxilliary    | 5         |
+
+#### Donor Geography
+Number of unique countries: **36**
+
+|  Continent      | Frequency* | Percent* |
+| --------------- | :-------:  |  :-----: |
+| Africa          | 2          |  0.3     |
+| Asia            | 152        |  25.5    |
+| Europe          | 253        |  42.4    |
+| Latin America   | 47         |  7.9     |
+| North America   | 143        |  24.0    |
+
+*All collaborations, before simplification by donor team	
+
+#### Donor Medal and Special Awards
+|  Medal colour    | Frequency* | Percent* |
+| ---------------- | :-------:  |  :-----: |
+| Gold             | 349        |  58.5    |
+| Silver           | 114        |  18.9    |
+| Bronze           | 90         |  15.1    |
+| No medal awarded | 45         |  7.5     |
+
+Collaborations whose donor team won, or was nominated for, at least one special award: **258(43.2%)**
+
+*All collaborations, before simplification by donor team	
+
 # Collaboration Network Analysis
 # Recommended Interventions
