@@ -7,14 +7,21 @@ This will likely end up being our "Model" page, which is another specific page r
   - results of lab to confirming results produced by model
   - usage of lab results to help make a better model? 
 ##Background
-  - phases of the aggregation cycle 
-  - spreading of the aggregation from mother to daughter to cell 
-  - effects of hsp104 on the aggregation
+###Phases of the Prion Cycle
+
+The life cycle of an prion protein can be summarized down into 4 stages: synthesis, conversion, fragmentation, and transmission (Sindi and Olofsson, 2013). Synthesis is when healthy Sup35 is created by the the yeast cell. It is then possible for it to be converted into the prion state either through spontaneous changes (Lancaster et al., 2009) or recruited to a growing aggregate, and then converted to the prion state as a part of the aggregate (Collins et al., 2004). The aggregate later fragments into smaller aggregates (Sindi and Olofsson, 2013), and is eventually transmitted through cell division into the daughter cell (Liebman and Chernoff, 2012).   
+
+<insert graphic of cycle>
+
+This aggregate fragmentation is crucial to spreading the aggregates throughout the population, due to aggregates larger than 20 monomers (Sindi and Olofsson, 2013) being unable to be easily transmitted to daughter cell. The fragmentation can be induced by several factors, such as the chaperone molecule, Hsp104 (Shorter and Lindquist, 2008). It has been found that the concentration of Hsp104 induces three different responses in the [PSI+] of the yeast population. Higher concentrations of Hsp 104 will "cure" the [PSI+] state and revert the Sup35 to its soluble form (Shorter and Lindquist, 2004) due to a large increase in fragmentation induced by the Hsp104 (Romanova and Chernoff, 2009). Underexpression of Hsp104 will also decrease of the portion of the yeast population infected with prions, due to a lack of fragmentation forming aggregates too large to pass to a daughter cell (Shorter and Lindquist, 2008). However, a more medial concentration will propagate the production of [PSI+] Sup35 through fragmentation of aggregates, producing smaller aggregates able to be inherited by the daughter cell. 
+
+<insert graphic of three different hsp104 concentration responses>
 
 # Modelling Aggregation
 Plot of the accumulation of Sup35 in the cell...
 
 ## Parameters
+The model was produced by using a Gillespie algorithm with 5 differe ""
 
 # Modelling Loss
 Plot of how the prion state is cured as a result of Hsp104 knockdown (and maybe expression)
