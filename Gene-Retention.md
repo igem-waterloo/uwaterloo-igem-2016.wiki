@@ -4,10 +4,9 @@ Zurich 2014 visualised their model _really_ well - we could try visualising our 
 We can talk about how we want to present our work next meeting
 
 # Overview
-How this fits into the project, why it's important
-**Retention Graph**
-Equation
+Plasmids are small circular DNA strands found in cells that can replicate independently of the cell’s chromosome. They are an incredibly important in biotechnology. Researchers often insert synthetic plasmids into cells, called DNA vectors. The cells then use their molecular machinery to express genes of interest on that plasmid and to replicate it. These techniques are used in this and many projects. 
 
+However, it has been observed that plasmid loss is a common phenomenon. Over time cells with plasmids may divide into plasmid-free and plasmid containing cells. This is a serious problem for researchers that hope to maximize the number of plasmid-carrying cells in their culture. Hence here we explore a model to better understand how plasmid loss works with the intention of developing methods to limit plasmid loss in the future.
 # Background
 Why we selected the equation we did, the conditions under which it will work, etc...
 
