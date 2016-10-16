@@ -21,13 +21,13 @@ This aggregate fragmentation is crucial to spreading the aggregates throughout t
 Plot of the accumulation of Sup35 in the cell...
 
 ## Parameters
-The agent-based model was written in Python with cells each containing a list of amyloids with associated monomer sizes, as well as a number of healthy Sup35. When the cell buds every 2 hours (Brewer et al., 1984), the aggregates under the 20 monomer size threshold (Sindi and Olofsson, 2013) are passed to the mother cell with a binomial distribution with a probability of 0.4. 
+The agent-based model was written in Python with cells each containing a list of amyloids with associated monomer sizes, as well as a number of healthy Sup35. When the cell buds every 2 hours (Brewer et al., 1984), the aggregates under the 20 monomer size threshold (Sindi and Olofsson, 2013) are passed to the mother cell with a binomial distribution with a probability of 0.4 (Olofsson and Sindi, 2014). 
 
-Between budding times, a Gillespie algorithm with 5 different "reactions" simulate the different Hsp104, Sup35 and aggregate interactions in the cell. The "reactions" are as follows: production of healthy Sup35, degradation of healthy Sup35, infection of healthy Sup35 through recruitment to an aggregate, curing of prion Sup35 by Hsp104 and the aggregation of two aggregates into one larger aggregate.
+Between budding times, a Gillespie algorithm with 5 different "reactions" simulate the different Hsp104, Sup35 and aggregate interactions in the cell. The "reactions" are as follows: production of healthy Sup35, degradation of healthy Sup35, infection of healthy Sup35 through recruitment to an aggregate, curing of prion Sup35 by Hsp104 and the aggregation of two aggregates into one larger aggregate. --replace with a table--
 
 # Modelling Loss
 Plot of how the prion state is cured as a result of Hsp104 knockdown (and maybe expression)
--mention of the crispr, link to Isaac's page
+-mention of the crispr, link to Isaac's page--
 
 ## Hsp104
 Both overexpression and knockdown cause curing of the prion state, how that affected the model; time scale
